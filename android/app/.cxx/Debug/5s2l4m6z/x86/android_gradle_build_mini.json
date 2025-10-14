@@ -1,0 +1,31 @@
+{
+  "buildFiles": [
+    "/Users/abdussamad/MyFiles/projects/Android/airbik/node_modules/react-native/ReactAndroid/cmake-utils/default-app-setup/CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "/Users/abdussamad/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+      "-C",
+      "/Users/abdussamad/MyFiles/projects/Android/airbik/android/app/.cxx/Debug/5s2l4m6z/x86",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "/Users/abdussamad/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+    "-C",
+    "/Users/abdussamad/MyFiles/projects/Android/airbik/android/app/.cxx/Debug/5s2l4m6z/x86",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {
+    "appmodules::@6890427a1f51a3e7e1df": {
+      "artifactName": "appmodules",
+      "abi": "x86",
+      "output": "/Users/abdussamad/MyFiles/projects/Android/airbik/android/app/build/intermediates/cxx/Debug/5s2l4m6z/obj/x86/libappmodules.so",
+      "runtimeFiles": [
+        "/Users/abdussamad/.gradle/caches/8.13/transforms/e0e25d5872fdd5bcca4af10d6c53bbe7/transformed/fbjni-0.7.0/prefab/modules/fbjni/libs/android.x86/libfbjni.so",
+        "/Users/abdussamad/.gradle/caches/8.13/transforms/6ec5df845f49c5eeab354751a7169421/transformed/react-android-0.79.2-debug/prefab/modules/jsi/libs/android.x86/libjsi.so",
+        "/Users/abdussamad/.gradle/caches/8.13/transforms/6ec5df845f49c5eeab354751a7169421/transformed/react-android-0.79.2-debug/prefab/modules/reactnative/libs/android.x86/libreactnative.so"
+      ]
+    }
+  }
+}

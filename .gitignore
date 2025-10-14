@@ -1,0 +1,42 @@
+# Node / RN
+node_modules/
+npm-debug.log*
+yarn.lock
+package-lock.json
+
+# RN build outputs
+android/.gradle/
+android/build/
+android/app/build/
+android/app/intermediates/
+android/app/outputs/
+android/app/src/main/assets/
+ios/build/
+ios/DerivedData/
+ios/Pods/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+.DS_Store
+
+# Keystores & secrets
+*.keystore
+*.jks
+*.pem
+*.p12
+.env
+.env.*
+android/gradle.properties
+# Android build outputs
+android/release/
+*.apk
+*.aab
+
+# Xcode user data
+**/*.xcuserdatad/
+**/*.xcworkspace/xcuserdata/
+
+# macOS cruft
+.DS_Store

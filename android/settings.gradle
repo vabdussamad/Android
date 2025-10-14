@@ -1,0 +1,45 @@
+// android/settings.gradle — RN 0.79 settings plugin + autolinking (Groovy)
+
+pluginManagement {
+  repositories {
+    google()
+    mavenCentral()
+    gradlePluginPortal()
+  }
+  // Load the React Native Gradle plugin from node_modules
+  includeBuild("../node_modules/@react-native/gradle-plugin")
+
+  // Optional: pin the plugin if you like; otherwise you can omit this block
+  // resolutionStrategy {
+  //   eachPlugin {
+  //     if (requested.id.id == "com.facebook.react.settings") {
+  //       useModule("com.facebook.react:react-native-gradle-plugin:0.79.2")
+  //     }
+  //   }
+  // }
+}
+
+// Apply the RN *settings* plugin (Groovy syntax)
+plugins {
+  id 'com.facebook.react.settings'
+}
+
+rootProject.name = "airbik"
+include(":app")
+
+// --- IMPORTANT: import the extension class so Groovy can resolve it ---
+import com.facebook.react.settings.RNSettingsExtension
+
+// Configure the settings extension (Groovy style)
+extensions.configure(RNSettingsExtension) { ext ->
+  ext.autolinkLibrariesFromCommand()
+}
+
+// --- DO NOT manually include RN modules here; let autolinking do it ---
+// Remove these if you added them earlier:
+//
+// include(":react-native-safe-area-context")
+// project(":react-native-safe-area-context").projectDir = file("../node_modules/react-native-safe-area-context/android")
+//
+// include(":react-native-webview")
+// project(":react-native-webview").projectDir = file("../node_modules/react-native-webview/android")

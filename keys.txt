@@ -1,0 +1,3 @@
+keystore
+password: airbik-password
+alias: airbik

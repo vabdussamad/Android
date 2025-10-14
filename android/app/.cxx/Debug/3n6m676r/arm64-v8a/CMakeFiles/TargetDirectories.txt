@@ -1,0 +1,6 @@
+D:/JJ/vv/airbik/android/app/.cxx/Debug/3n6m676r/arm64-v8a/CMakeFiles/appmodules.dir
+D:/JJ/vv/airbik/android/app/.cxx/Debug/3n6m676r/arm64-v8a/CMakeFiles/edit_cache.dir
+D:/JJ/vv/airbik/android/app/.cxx/Debug/3n6m676r/arm64-v8a/CMakeFiles/rebuild_cache.dir
+D:/JJ/vv/airbik/android/app/.cxx/Debug/3n6m676r/arm64-v8a/RNCWebViewSpec_autolinked_build/CMakeFiles/react_codegen_RNCWebViewSpec.dir
+D:/JJ/vv/airbik/android/app/.cxx/Debug/3n6m676r/arm64-v8a/RNCWebViewSpec_autolinked_build/CMakeFiles/edit_cache.dir
+D:/JJ/vv/airbik/android/app/.cxx/Debug/3n6m676r/arm64-v8a/RNCWebViewSpec_autolinked_build/CMakeFiles/rebuild_cache.dir

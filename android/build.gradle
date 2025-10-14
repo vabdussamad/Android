@@ -1,0 +1,38 @@
+buildscript {
+  repositories {
+    google()
+    mavenCentral()
+  }
+}
+
+plugins {
+  id "com.android.application" version "8.9.0" apply false
+  id "com.android.library"     version "8.9.0" apply false
+  id "org.jetbrains.kotlin.android" version "1.9.24" apply false
+}
+
+
+allprojects {
+  repositories {
+    google()
+    mavenCentral()
+  }
+}
+
+subprojects { subproject ->
+  afterEvaluate {
+    if (subproject.plugins.hasPlugin('com.android.application') ||
+        subproject.plugins.hasPlugin('com.android.library')) {
+      subproject.android {
+        // AGP accepts either; keep both for compatibility
+        try { compileSdk 35 } catch (ignored) { compileSdkVersion 35 }
+        defaultConfig {
+          minSdk 24
+          targetSdk 35
+        }
+      }
+    }
+  }
+}
+
+

@@ -1,0 +1,22 @@
+ pluginManagement {
+   repositories {
+     google()
+     mavenCentral()
+     gradlePluginPortal()
+   }
+   // Make RN’s Gradle plugins available from node_modules
+   includeBuild("../node_modules/@react-native/gradle-plugin")
+ }
+ 
+ plugins {
+   // must be applied (NO “apply false”, NO version)
+   id 'com.facebook.react.settings'
+ }
+ 
+ rootProject.name = 'airbik'
+ include ':app'
+ 
+ // call after the plugin is applied
+ react {
+   autolinkLibrariesFromCommand()
+ }

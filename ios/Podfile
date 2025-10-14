@@ -1,0 +1,75 @@
+# ----------------------------
+# Podfile for airbik (React Native)
+# ----------------------------
+
+# Resolve react_native_pods.rb with node to allow for hoisting
+require Pod::Executable.execute_command('node', ['-p',
+  'require.resolve(
+    "react-native/scripts/react_native_pods.rb",
+    {paths: [process.argv[1]]},
+  )', __dir__]).strip
+
+# Use RN helper APIs
+platform :ios, min_ios_version_supported
+prepare_react_native_project!
+
+# ---- Force a stable Node path for all scripts ----
+# Apple Silicon default:
+NODE_BIN = '/opt/homebrew/bin/node'
+# If you’re on Intel, use:
+# NODE_BIN = '/usr/local/bin/node'
+
+# Let CocoaPods-run scripts see Node during `pod install`
+ENV['NODE_BINARY'] = NODE_BIN
+# Also ensure PATH contains the directory (helps some subscripts)
+ENV['PATH'] = "#{File.dirname(NODE_BIN)}:#{ENV['PATH']}"
+
+# Linkage toggle if you ever need frameworks
+linkage = ENV['USE_FRAMEWORKS']
+if linkage != nil
+  Pod::UI.puts "Configuring Pod with #{linkage}ally linked Frameworks".green
+  use_frameworks! :linkage => linkage.to_sym
+end
+
+target 'airbik' do
+  config = use_native_modules!
+
+  use_react_native!(
+    :path => config[:reactNativePath],
+    # Absolute path to app root (RN 0.7x style)
+    :app_path => "#{Pod::Config.instance.installation_root}/..",
+    :hermes_enabled => true # default; set to false if you want to disable Hermes
+  )
+
+  post_install do |installer|
+    # Standard RN post-install
+    react_native_post_install(
+      installer,
+      config[:reactNativePath],
+      :mac_catalyst_enabled => false
+      # :ccache_enabled => true
+    )
+
+    # ---- Make Xcode builds use the same stable Node path ----
+    # 1) Apply to all Pods targets
+    installer.pods_project.targets.each do |t|
+      t.build_configurations.each do |cfg|
+        cfg.build_settings['NODE_BINARY'] = NODE_BIN
+      end
+    end
+    # 2) Apply to aggregate targets (so user project build phases inherit it)
+    installer.aggregate_targets.each do |agg|
+      agg.user_project.native_targets.each do |t|
+        t.build_configurations.each do |cfg|
+          cfg.build_settings['NODE_BINARY'] = NODE_BIN
+        end
+      end
+      agg.user_project.save
+    end
+
+    # Optional: keep the new build system on (avoids some “Yoga target ended” glitches)
+    installer.pods_project.build_configurations.each do |cfg|
+      cfg.build_settings['BUILD_LIBRARY_FOR_DISTRIBUTION'] ||= 'NO'
+    end
+  end
+end

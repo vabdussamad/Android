@@ -1,0 +1,18 @@
+# ninja log v5
+6	77	0	D:/JJ/vv/airbik/android/app/.cxx/RelWithDebInfo/6k4s4p6l/arm64-v8a/CMakeFiles/cmake.verify_globs	8862afb1145a0f81
+10968	11129	7690005702954001	D:/JJ/vv/airbik/android/app/build/intermediates/cxx/RelWithDebInfo/6k4s4p6l/obj/arm64-v8a/libappmodules.so	2e44a9e3d93199f8
+1	10197	7690005693466611	CMakeFiles/appmodules.dir/D_/JJ/vv/airbik/android/app/build/generated/autolinking/src/main/jni/autolinking.cpp.o	f453aa443560cb1
+12	10967	7690005701154327	CMakeFiles/appmodules.dir/OnLoad.cpp.o	628c108d182f1b76
+2	55	0	D:/JJ/vv/airbik/android/app/.cxx/RelWithDebInfo/6k4s4p6l/arm64-v8a/CMakeFiles/cmake.verify_globs	8862afb1145a0f81
+85	26607	7690158766291970	RNCWebViewSpec_autolinked_build/CMakeFiles/react_codegen_RNCWebViewSpec.dir/react/renderer/components/RNCWebViewSpec/States.cpp.o	de09395fa620a1c8
+34	31654	7690158820426339	RNCWebViewSpec_autolinked_build/CMakeFiles/react_codegen_RNCWebViewSpec.dir/RNCWebViewSpec-generated.cpp.o	b84dedcd35116b8c
+77	33738	7690158839825978	RNCWebViewSpec_autolinked_build/CMakeFiles/react_codegen_RNCWebViewSpec.dir/react/renderer/components/RNCWebViewSpec/RNCWebViewSpecJSI-generated.cpp.o	2ac10500c8d0ba66
+27	35761	7690158861994139	CMakeFiles/appmodules.dir/OnLoad.cpp.o	471698c2b65e1266
+70	37712	7690158881873445	RNCWebViewSpec_autolinked_build/CMakeFiles/react_codegen_RNCWebViewSpec.dir/react/renderer/components/RNCWebViewSpec/ShadowNodes.cpp.o	c77d6a0d7ff0682
+62	38001	7690158884626504	RNCWebViewSpec_autolinked_build/CMakeFiles/react_codegen_RNCWebViewSpec.dir/react/renderer/components/RNCWebViewSpec/EventEmitters.cpp.o	eec177ee9c6b0ca1
+56	40830	7690158913081462	RNCWebViewSpec_autolinked_build/CMakeFiles/react_codegen_RNCWebViewSpec.dir/react/renderer/components/RNCWebViewSpec/ComponentDescriptors.cpp.o	6682a140e860c7ef
+21	41089	7690158915679774	CMakeFiles/appmodules.dir/D_/JJ/vv/airbik/android/app/build/generated/autolinking/src/main/jni/autolinking.cpp.o	13a2fb2ca5fdc170
+97	41555	7690158920354481	RNCWebViewSpec_autolinked_build/CMakeFiles/react_codegen_RNCWebViewSpec.dir/react/renderer/components/RNCWebViewSpec/Props.cpp.o	cb23227ac51c6ece
+41556	41867	7690158923567296	D:/JJ/vv/airbik/android/app/build/intermediates/cxx/RelWithDebInfo/6k4s4p6l/obj/arm64-v8a/libappmodules.so	c76946a01ff344a0
+4	96	0	D:/JJ/vv/airbik/android/app/.cxx/RelWithDebInfo/6k4s4p6l/arm64-v8a/CMakeFiles/cmake.verify_globs	8862afb1145a0f81
+1	83	0	D:/JJ/vv/airbik/android/app/.cxx/RelWithDebInfo/6k4s4p6l/arm64-v8a/CMakeFiles/cmake.verify_globs	8862afb1145a0f81

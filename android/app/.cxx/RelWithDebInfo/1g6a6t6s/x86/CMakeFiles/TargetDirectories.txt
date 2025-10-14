@@ -1,0 +1,3 @@
+/Users/abdussamad/MyFiles/projects/Android/airbik/android/app/.cxx/RelWithDebInfo/1g6a6t6s/x86/CMakeFiles/appmodules.dir
+/Users/abdussamad/MyFiles/projects/Android/airbik/android/app/.cxx/RelWithDebInfo/1g6a6t6s/x86/CMakeFiles/edit_cache.dir
+/Users/abdussamad/MyFiles/projects/Android/airbik/android/app/.cxx/RelWithDebInfo/1g6a6t6s/x86/CMakeFiles/rebuild_cache.dir

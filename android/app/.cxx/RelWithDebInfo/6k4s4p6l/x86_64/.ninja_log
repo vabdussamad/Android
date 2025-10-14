@@ -1,0 +1,18 @@
+# ninja log v5
+3	58	0	D:/JJ/vv/airbik/android/app/.cxx/RelWithDebInfo/6k4s4p6l/x86_64/CMakeFiles/cmake.verify_globs	5c9dc32da1478b7c
+1	6008	7690006331108769	CMakeFiles/appmodules.dir/D_/JJ/vv/airbik/android/app/build/generated/autolinking/src/main/jni/autolinking.cpp.o	783387d80b905e68
+8	6551	7690006336512864	CMakeFiles/appmodules.dir/OnLoad.cpp.o	bd2f0c5273c7a002
+6551	6724	7690006338450148	D:/JJ/vv/airbik/android/app/build/intermediates/cxx/RelWithDebInfo/6k4s4p6l/obj/x86_64/libappmodules.so	a4db463449f45285
+3	234	0	D:/JJ/vv/airbik/android/app/.cxx/RelWithDebInfo/6k4s4p6l/x86_64/CMakeFiles/cmake.verify_globs	5c9dc32da1478b7c
+121	18732	7690160367299390	RNCWebViewSpec_autolinked_build/CMakeFiles/react_codegen_RNCWebViewSpec.dir/react/renderer/components/RNCWebViewSpec/States.cpp.o	600b840eec7261ab
+175	24372	7690160423258124	RNCWebViewSpec_autolinked_build/CMakeFiles/react_codegen_RNCWebViewSpec.dir/react/renderer/components/RNCWebViewSpec/RNCWebViewSpecJSI-generated.cpp.o	84227bb47fcc38ab
+104	27145	7690160451420467	RNCWebViewSpec_autolinked_build/CMakeFiles/react_codegen_RNCWebViewSpec.dir/RNCWebViewSpec-generated.cpp.o	9812940df1d368c2
+50	31621	7690160496295534	CMakeFiles/appmodules.dir/OnLoad.cpp.o	797edf02e294e5d6
+192	32282	7690160502879384	RNCWebViewSpec_autolinked_build/CMakeFiles/react_codegen_RNCWebViewSpec.dir/react/renderer/components/RNCWebViewSpec/ShadowNodes.cpp.o	7bc12c3946ff76a3
+71	35272	7690160532840709	RNCWebViewSpec_autolinked_build/CMakeFiles/react_codegen_RNCWebViewSpec.dir/react/renderer/components/RNCWebViewSpec/EventEmitters.cpp.o	3af72c9e4ea97b41
+160	38141	7690160561584981	RNCWebViewSpec_autolinked_build/CMakeFiles/react_codegen_RNCWebViewSpec.dir/react/renderer/components/RNCWebViewSpec/Props.cpp.o	812e6c59f5577820
+85	38530	7690160565519470	RNCWebViewSpec_autolinked_build/CMakeFiles/react_codegen_RNCWebViewSpec.dir/react/renderer/components/RNCWebViewSpec/ComponentDescriptors.cpp.o	7f071b05997612df
+60	39172	7690160572122704	CMakeFiles/appmodules.dir/D_/JJ/vv/airbik/android/app/build/generated/autolinking/src/main/jni/autolinking.cpp.o	4ca9aa0b67fdd865
+39173	39614	7690160575796573	D:/JJ/vv/airbik/android/app/build/intermediates/cxx/RelWithDebInfo/6k4s4p6l/obj/x86_64/libappmodules.so	bf54d1650d7e4999
+2	50	0	D:/JJ/vv/airbik/android/app/.cxx/RelWithDebInfo/6k4s4p6l/x86_64/CMakeFiles/cmake.verify_globs	5c9dc32da1478b7c
+2	47	0	D:/JJ/vv/airbik/android/app/.cxx/RelWithDebInfo/6k4s4p6l/x86_64/CMakeFiles/cmake.verify_globs	5c9dc32da1478b7c

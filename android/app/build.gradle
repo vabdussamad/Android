@@ -1,0 +1,79 @@
+plugins {
+  id("com.android.application")
+  id("org.jetbrains.kotlin.android")
+  // RN's new Gradle plugin (resolved from settings.gradle includeBuild)
+  id("com.facebook.react")
+}
+
+// Exclude WebView from Codegen only (fixes the CMake/codegen jni error)
+ext {
+  react = [
+    codegenExcludes: ["**/react-native-webview/**"]
+  ]
+}
+
+android {
+  namespace "com.airbik"
+  compileSdk 35 // Keep this to the latest SDK
+  buildToolsVersion "35.0.0"
+
+project.ext.react = [
+    enableHermes: true,  // <- make sure this is true
+    // ...any other React config
+]
+
+  defaultConfig {
+    applicationId "com.airbik"
+    minSdk 24
+    targetSdk 35 // Keep this to the latest SDK
+    versionCode 3 // must strictly increase every upload to google play
+    versionName "1.2.0" //Also change during upload to google play
+  }
+
+  signingConfigs {
+    debug {
+      storeFile file(AIRBIK_STORE_FILE)
+      storePassword AIRBIK_STORE_PASSWORD
+      keyAlias AIRBIK_KEY_ALIAS
+      keyPassword AIRBIK_KEY_PASSWORD
+    }
+  }
+
+  buildTypes {
+    debug {
+      signingConfig signingConfigs.debug
+    }
+    release {
+      signingConfig signingConfigs.debug
+      minifyEnabled false
+      proguardFiles getDefaultProguardFile("proguard-android.txt"), "proguard-rules.pro"
+    }
+  }
+
+  // ✅ Correct place: sibling of signingConfigs/buildTypes
+  packagingOptions {
+    jniLibs {
+      // required for 16 KB page size compliance (uncompressed .so)
+      useLegacyPackaging false
+    }
+  }
+}
+
+dependencies {
+  implementation("com.facebook.react:react-android")
+
+  if ((findProperty("hermesEnabled") ?: "true").toBoolean()) {
+    implementation("com.facebook.react:hermes-android")
+  } else {
+    implementation("io.github.react-native-community:jsc-android:241213.1.0")
+  }
+
+  // Do NOT add manual project(":react-native-webview") here; autolinking will handle it.
+  implementation(project(":react-native-safe-area-context"))
+  implementation(project(":react-native-webview"))
+}
+
+// Optional: point to a specific Node binary for bundle tasks
+react {
+  nodeExecutableAndArgs = ["/opt/homebrew/bin/node"]
+}

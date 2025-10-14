@@ -1,0 +1,7 @@
+# ninja log v5
+0	6	0	clean	438c668489dc021d
+41	76	1757114840835918196	build.ninja	20e2d2adbd6f07e1
+1	22	0	/Users/abdussamad/MyFiles/projects/Android/airbik/android/app/.cxx/RelWithDebInfo/62724k68/x86/CMakeFiles/cmake.verify_globs	4e1eda49a0e4a9a5
+22	52	1757114840835918196	build.ninja	20e2d2adbd6f07e1
+0	7	0	/Users/abdussamad/MyFiles/projects/Android/airbik/android/app/.cxx/RelWithDebInfo/62724k68/x86/CMakeFiles/cmake.verify_globs	4e1eda49a0e4a9a5
+0	4	0	clean	438c668489dc021d
